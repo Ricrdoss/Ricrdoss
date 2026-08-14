@@ -7,4 +7,6 @@ I'm an enthusiastic junior developer based in the Czech Republic. I love buildin
 * 🤖 **Discord Bots:** I enjoy developing and configuring custom bots for community management.
 * 🐳 **Homelab & Hardware:** In my free time, I tinker with my self-hosted home server setup.
 
+* Check out my website! [ricrd.dev](https://ricrd.dev)
+
 ![Views](https://visitor-badge.laobi.icu/badge?page_id=ricrdoss)

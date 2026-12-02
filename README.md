@@ -31,15 +31,6 @@ Building neat web apps, Discord bots, and tinkering with self-hosted infrastruct
 
 ---
 
-### 📊 GitHub Stats
-
-<div align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Ricrdoss&show_icons=true&theme=tokyonight&hide_border=true" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Ricrdoss&layout=compact&theme=tokyonight&hide_border=true" />
-</div>
-
----
-
 <div align="center">
   🌐 Check out my website at <a href="https://ricrd.dev"><strong>ricrd.dev</strong></a>
 </div>
